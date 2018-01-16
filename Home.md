@@ -1,4 +1,7 @@
 Welcome to the IoT_SmartShoppingCart wiki!
 
+# Create image from dockerfile
+docker build -t wpfiot .
+
 # Run docker image
-docker run -d --name <image-name> -p 3307:3306 -e MYSQL_ROOT_PASSWORD=masterkey mysql/mysql-server
+docker run -d --name wpfiot -p 3307:3306 -e MYSQL_ROOT_PASSWORD=masterkey wpfiot
